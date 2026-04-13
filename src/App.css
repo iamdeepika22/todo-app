@@ -127,6 +127,11 @@ body {
   height: 16px;
 }
 
+.task button {
+  border: none;
+  background: none;
+}
+
 .completed {
   text-decoration: line-through;
   color: #aaa;
